@@ -1,0 +1,40 @@
+
+:root {
+    --bg: #0d0d0d;
+    --text: #e0e0e0;
+    --accent: #76b900;
+    --accent-light: #94e300;
+    --glass: rgba(255, 255, 255, 0.06);
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 { 
+    color: #fff; 
+    font-weight: 800; 
+}
+
+strong { color: var(--accent-light); }
+
+em { color: var(--accent); }
+
+a {
+    color: var(--accent-light);
+    text-decoration: none;
+
+    &:hover { color: #fff; }
+}
